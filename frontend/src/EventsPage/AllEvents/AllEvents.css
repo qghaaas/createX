@@ -1,0 +1,111 @@
+.allevents {
+    width: 100%;
+    height: fit-content;
+    background: none;
+    padding: 0;
+}
+
+.container_allevents {
+    margin-bottom: 60px;
+}
+
+.allevents-inner {
+    width: 100%;
+}
+
+.main-title_allevents {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.events-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 40px;
+
+}
+
+.filter-block {
+    display: flex;
+    gap: 0 12px;
+    align-items: center;
+}
+
+.filter-block label {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 160%;
+    color: #424551;
+}
+
+.dropdown {
+    color: #424551;
+    position: relative;
+    min-width: 160px;
+
+}
+
+.dropdown select {
+    padding: 11px 16px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border: 1px solid #D7DADD;
+    border-radius: 4px;
+    width: 100%;
+    color: #424551;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.dropdown::after {
+    content: "";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    background-image: url("./img/arrowDown.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+.count-input {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #424551;
+    padding: 11px 16px;
+    border: 1px solid #D7DADD;
+    border-radius: 4px;
+}
+
+.events-per-page {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #787A80;
+}
+
+.view-switch {
+    display: flex;
+    align-items: center;
+    gap: 0 12px;
+}
+
+.filter-search_allevents {
+    padding: 11px 16px;
+    max-width: 282px;
+}
+
+.lect-work-card_allevents {
+    border: 1px solid #E5E8ED
+}
+
+.main-title-events {
+    display: none;
+}

@@ -1,0 +1,46 @@
+.registercourse {
+    width: 100%;
+    height: fit-content;
+    background-image: url('./img/RegisterCourseBG.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 80px 0 100px;
+}
+
+.registercourse-inner {
+    width: 100%;
+    padding-top: 180px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-title_registercourse {
+    margin-bottom: 40px;
+}
+
+.registercourse-m_content {
+    max-width: 495px;
+    width: 100%;
+}
+
+.registercourse-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.registercourse-form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.registercourse-form_group input {
+    padding: 13px 16px;
+}
+
+.link-redBTN_registercourse {
+    margin-top: 16px;
+}

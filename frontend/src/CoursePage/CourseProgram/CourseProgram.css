@@ -1,0 +1,74 @@
+.courserogram {
+    width: 100%;
+    height: fit-content;
+    padding: 54px 0 120px;
+}
+
+.courserogram-inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.main-title_courserogram {
+    margin-bottom: 60px;
+}
+
+.courserogram-content {
+    max-width: 600px;
+    width: 100%;
+}
+
+.courserogram-lesson {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-height: 528px;
+}
+
+.courserogram-lesson li {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.courserogram-lesson_drop {
+    display: flex;
+    align-items: center;
+}
+
+.courserogram-lesson button {
+    width: 20px;
+    height: 20px;
+    margin-right: 20px;
+}
+
+.courserogram-lesson span {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #FF3F3A;
+    margin-right: 8px;
+}
+
+.courserogram-lesson span>span {
+    margin-right: 4px;
+}
+
+.courserogram-lesson h3 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    color: #1E212C;
+}
+
+.courserogram-lesson li>p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    color: #424551;
+    padding-left: 40px;
+}
+

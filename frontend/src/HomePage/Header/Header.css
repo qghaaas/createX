@@ -1,0 +1,130 @@
+.header {
+    width: 100%;
+    height: fit-content;
+    background: url('./img/headerBG.jpg') center/cover no-repeat;
+    padding-bottom: 80px;
+}
+
+.header-inner {
+    width: 100%;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 90px;
+}
+
+.header-main_content {
+    max-width: 500px;
+}
+
+.playBtn_item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 32px;
+    font-size: 15px;
+}
+
+.playBtn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #FF3F3A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    transition: transform .25s;
+}
+
+.playBtn:hover {
+    transform: scale(1.08);
+}
+
+.playBtn::before,
+.playBtn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: rgba(255, 61, 61, 0.3);
+    animation: pulse 2s infinite;
+}
+
+.playBtn::after {
+    animation-delay: .6s;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: .8;
+    }
+
+    100% {
+        transform: scale(2.2);
+        opacity: 0;
+    }
+}
+
+.header-text h1 {
+    font-size: 62px;
+    line-height: 130%;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 48px;
+}
+
+.header-link_text {
+    display: flex;
+    gap: 24px;
+}
+
+.link-redBorder-explore{
+    width: 148px;
+}
+
+.link-redBTN_explore {
+    width: 201px;
+}
+
+.headerContentImg {
+    position: relative;
+    bottom: 12px;
+    width: 50%;
+    height: auto;
+}
+
+.header-bot_inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-bot_inner li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-bot_inner h2 {
+    font-size: 46px;
+    font-weight: 900;
+}
+
+.header-bot_inner p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #1E212C;
+}
+
+.hea-b_circle {
+    background: #FF3F3A;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}

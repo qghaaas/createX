@@ -1,0 +1,28 @@
+.othercourses {
+    width: 100%;
+    height: fit-content;
+    padding: 120px 0 180px;
+}
+
+.othercourses-inner {
+    width: 100%;
+}
+
+.othercourses-slider {
+    margin-bottom: 80px;
+}
+
+.othercourses-bot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0 40px;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 150%;
+    color: #1E212C;
+}
+
+.link-redBTN_othercourses {
+    width: 203px;
+}

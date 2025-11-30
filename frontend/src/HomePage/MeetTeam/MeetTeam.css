@@ -1,0 +1,245 @@
+.meetteam_testimonials {
+    width: 100%;
+    height: fit-content;
+    background-image: url('./img/MeetTeamBG.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 166px 0 100px 0;
+}
+
+.testimonials-bg_Courses {
+    width: 100%;
+    height: fit-content;
+    background-image: url('./img/testimonalsBG.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 80px 0 100px 0;
+}
+
+.meetteam-inner {
+    width: 100%;
+    margin-bottom: 180px;
+}
+
+.main-title_meetteam {
+    margin-bottom: 12px;
+}
+
+.meetteam-card {
+    width: 98%;
+    height: 43.65vh;
+}
+
+.meetteam-card_top {
+    background: #FFCF2D;
+    max-height: 340px;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    margin-bottom: 16px;
+    border-radius: 4px;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.meetteam-card_top::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    background: linear-gradient(180deg,
+            rgba(30, 33, 44, 0) 43.9%,
+            rgba(30, 33, 44, 0.03) 55.21%,
+            rgba(30, 33, 44, 0.33) 68.73%,
+            rgba(30, 33, 44, 0.56) 76.17%,
+            rgba(30, 33, 44, 0.768225) 83.75%,
+            rgba(30, 33, 44, 0.92) 91.49%,
+            #1E212C 100%);
+    pointer-events: none;
+}
+
+.meetteam-card_top:hover::after {
+    opacity: 1;
+}
+
+.meetteam-card_cosial {
+    display: flex;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.meetteam-card_top:hover .meetteam-card_cosial {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.meetteam-card_bot {
+    text-align: center;
+}
+
+.meetteam-card_bot p {
+    color: #424551;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    margin-bottom: 4px;
+}
+
+.meetteam-card_bot span {
+    color: #787A80;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 160%;
+}
+
+.meetteam-swip_slide {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 48px;
+}
+
+.meetteam-swip_slide button {
+    width: 48px;
+    height: 48px;
+    border-radius: 100%;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.swiper-next_btn,
+.swiper-next_btn_review {
+    transform: rotate(180deg);
+}
+
+.meetteam-swip_slide button:hover {
+    background: #FF3F3A;
+}
+
+.meetteam-swip_slide button img {
+    transition: filter 0.3s ease;
+}
+
+.meetteam-swip_slide button:hover img {
+    filter: brightness(0) invert(1);
+}
+
+
+/* testimonials------------------- */
+.testimonials-inner {
+    width: 100%;
+}
+
+.main-title_testimonials {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.testimonials-card {
+    max-width: 1020px;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    padding: 64px 105px;
+    border-radius: 4px;
+    box-shadow: 0px 4px 4px -4px #1E212C08,
+        0px 12px 10px -6px #9A9CA50A,
+        0px 30px 24px -10px #9A9CA50D,
+        0px 80px 80px -20px #9A9CA514;
+    gap: 30px;
+    justify-content: center;
+    position: relative;
+}
+
+.testimonials-card_inner {
+    width: 95%;
+}
+
+.testimonials-card_inner p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #424551;
+    margin-bottom: 24px;
+}
+
+.testimonials-card_user {
+    display: flex;
+    align-items: center;
+    gap: 0 20px;
+}
+
+.testimonials-card_user p {
+    color: #1E212C;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 160%;
+    margin-bottom: 4px;
+}
+
+.testimonials-card_user span {
+    color: #787A80;
+    font-family: 400;
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.testimonials-swip_slide {
+    justify-content: space-between;
+    z-index: 2;
+    margin: 0;
+}
+
+.testimonials-pagination {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.pagination-bar {
+    width: 30px;
+    border-radius: 3px;
+    transition: background 0.3s ease;
+    border: 2px solid #B3B7BC
+}
+
+.pagination-bar.active {
+    border: 2px solid #424551
+}
+
+.testimonials-card_block {
+    display: flex;
+    margin-bottom: 60px;
+}
+
+.swiper-slide,
+.swiper-slide-active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.meetteam-card_cosial img {
+    opacity: 0.6;
+    transition: opacity 0.2s ease transform 0.3 ease;
+    width: 20px;
+    height: 20px;
+}
+
+.meetteam-card_cosial a:hover img {
+    opacity: 1;
+    scale: calc(1.1);
+}

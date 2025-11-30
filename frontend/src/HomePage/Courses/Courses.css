@@ -1,0 +1,105 @@
+.courses {
+    width: 100%;
+    height: fit-content;
+}
+
+.courses-inner {
+    width: 100%;
+    color: #1E212C;
+    padding-bottom: 180px;
+}
+
+.courses-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 60px;
+}
+
+.link-redBorder_courses {
+    width: 202px;
+}
+
+.courses-card_block {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(35rem, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+.courses-card {
+    background: #fff;
+    overflow: hidden;
+    display: flex;
+    box-shadow:
+        0px 4px 4px -4px #1E212C08,
+        0px 12px 10px -6px #9A9CA50A,
+        0px 30px 24px -10px #9A9CA50D,
+        0px 80px 80px -20px #9A9CA514;
+    min-height: 214px;
+}
+
+.courses-card img {
+    width: 35.5%;
+    height: auto;
+    object-fit: cover;
+}
+
+.courses-card_inner {
+    background: #fff;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+    border: 1px solid #E5E8ED;
+    width: 100%;
+    transition:
+        transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-origin: center;
+    height: auto;
+}
+
+.courses-card:hover .courses-card_inner {
+    transform: scale(1.03);
+    box-shadow:
+        0px 4px 4px -4px #1E212C0D,
+        0px 12px 10px -6px #9A9CA514,
+        0px 30px 24px -10px #9A9CA51A,
+        0px 80px 80px -20px #9A9CA529;
+}
+
+.courses-card_cite {
+    color: #fff;
+    border-radius: 4px;
+    width: fit-content;
+    padding: 1px 8px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.courses-card_inner h3 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+}
+
+.courses-card_price-by {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 150%;
+}
+
+.courses-card_price-by span {
+    font-weight: 700;
+    color: #FF4242;
+    font-size: 18px;
+}
+
+.courses-card_price-by p {
+    font-weight: 400;
+    font-size: 18px;
+    color: #787A80;
+}

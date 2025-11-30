@@ -1,0 +1,59 @@
+.subscribe {
+    width: 100%;
+    height: fit-content;
+    padding: 120px 0 180px;
+    background: linear-gradient(55.95deg,
+            rgba(255, 63, 58, 0.2) 0%,
+            rgba(247, 94, 5, 0.2) 100%);
+    position: relative;
+}
+
+.subscribe-inner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+
+.main-title-subscribe {
+    margin-bottom: 60px;
+    text-align: center;
+    width: 70%;
+}
+
+.subscribe-form {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 600px;
+    width: 100%;
+}
+
+.subscribe-form input,
+.subscribe-form input:focus {
+    border: 1px solid #D7DADD;
+    padding: 13px 16px;
+    flex: 1;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 160%;
+    color: #9A9CA5;
+}
+
+.link-redBTN-subscribe {
+    width: 154px;
+}
+
+.subscribeBG {
+    width: 100%;
+    position: absolute;
+    display: flex;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+    bottom: 0;
+    z-index: 1;
+}

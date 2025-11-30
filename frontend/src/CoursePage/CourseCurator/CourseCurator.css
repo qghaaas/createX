@@ -1,0 +1,299 @@
+.coursecurator {
+    width: 100%;
+    height: fit-content;
+    background-image: url('./img/coursecuratorBG.png');
+    padding: 66px 0 126px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.coursecurator-inner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 180px;
+}
+
+.coursecurator-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.coursecurator-about {
+    max-width: 600px;
+    width: 100%;
+}
+
+.main-title_coursecurator h2 {
+    margin-bottom: 16px;
+}
+
+.main-title_coursecurator p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #787A80;
+}
+
+.coursecurator-about_item {
+    margin: 32px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.coursecurator-about_item li {
+    display: flex;
+    align-items: center;
+    gap: 0 8px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+}
+
+.coursecurator-about_description {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    color: #424551;
+    margin-bottom: 40px;
+}
+
+.coursecurator-social_link {
+    display: flex;
+    align-items: center;
+    gap: 0 24px;
+}
+
+.coursecurator-social_link img {
+    transition: scale 0.2 ease;
+}
+
+.coursecurator-social_link img:hover {
+    scale: calc(1.2);
+    filter: brightness(0) saturate(100%) invert(45%) sepia(98%) saturate(2875%) hue-rotate(354deg) brightness(101%) contrast(102%);
+}
+
+.coursecurator-IMG {
+    border-radius: 4px;
+    background-color: #FFCF2D;
+    padding: 0 19px;
+    height: 580px;
+    width: 496px;
+}
+
+.coursecurator-IMG img {
+    position: relative;
+    bottom: 20px;
+}
+
+
+
+
+/* Main-steps--------------------------- */
+.main-title_steps {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.main-steps_process {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.process-item_number {
+    color: #D7DADD;
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    margin-bottom: 4px;
+    display: flex;
+    gap: 0 22px;
+    min-height: 84px;
+    align-items: center;
+}
+
+.main-steps_process-item h3 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    color: #1E212C;
+    margin-bottom: 8px;
+}
+
+.main-steps_process-item p {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 160%;
+    color: #787A80;
+}
+
+
+.last-step .process-item_number img {
+    display: none;
+}
+
+.last-step .process-item_number {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: rgba(255, 63, 58, 0.12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    transition: transform .25s;
+    color: #FF3F3A;
+}
+
+.last-step .process-item_number:hover {
+    transform: scale(1.08);
+}
+
+.last-step .process-item_number::before,
+.last-step .process-item_number::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: rgba(255, 63, 58, 0.12);
+    animation: pulse 2s infinite;
+}
+
+.last-step .process-item_number::after {
+    animation-delay: .6s;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: .6;
+    }
+
+    100% {
+        transform: scale(2.2);
+        opacity: 0;
+    }
+}
+
+
+
+/* discount--------------------------------- */
+.discount {
+    background-image: url('./img/discountBG.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 48px 60px;
+}
+
+.discount-top {
+    display: flex;
+    margin-bottom: 26px;
+    justify-content: space-between;
+    color: #1E212C;
+}
+
+.discount-top h2 {
+    font-weight: 900;
+    font-size: 32px;
+    line-height: 130%;
+}
+
+.discount-timer {
+    display: flex;
+    gap: 0 24px;
+}
+
+.timer-item {
+    text-align: center;
+}
+
+.timer-item h5 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 130%;
+    margin-bottom: 4px;
+}
+
+.timer-item p {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+}
+
+.discount-form {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0 24px;
+}
+
+.discount-input_group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+
+}
+
+.discount-input_group label,
+.discount-input_group input,
+.registercourse-form_group label,
+.registercourse-form_group input {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #424551;
+}
+
+.discount-input_group input,
+.registercourse-form_group input {
+    border: 1px solid #D7DADD;
+    padding: 10.5px 16px;
+    border-radius: 4px;
+    color: #9A9CA5;
+}
+
+.discount-input_group input::placeholder,
+.registercourse-form_group input::placeholder {
+    color: #9A9CA5;
+}
+
+.link-redBTN_discount {
+    width: 165px;
+    line-height: 44px;
+}
+
+
+
+/* benefit-course------------------------------------------- */
+.benefit-course {
+    display: flex;
+    justify-content: space-between;
+    gap: 0 135px;
+}
+
+.benefit-course_item {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 32px;
+    width: 70%;
+}
+
+.benefit-course_item li {
+    display: flex;
+    align-items: center;
+    gap: 0 16px;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    color: #424551;
+}

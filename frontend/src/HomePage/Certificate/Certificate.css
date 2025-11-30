@@ -1,0 +1,42 @@
+.certificate {
+    width: 100%;
+    height: fit-content;
+    padding: 120px 0;
+}
+
+.certificate-inner {
+    width: 100%;
+    color: #424551;
+    display: flex;
+    position: relative;
+}
+
+.create-certificate {
+    width: 33%;
+}
+
+.main-title_certificate {
+    text-align: left;
+    margin-bottom: 48px;
+}
+
+.create-certificate p {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 160%;
+    margin-bottom: 32px;
+}
+
+.certificate-institutes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0 40px;
+}
+
+.certificateIMG {
+    width: 100%;
+    max-width: 705px;
+    position: absolute;
+    right: 0;
+}

@@ -1,0 +1,133 @@
+.coursesblok {
+    width: 100%;
+    height: fit-content;
+    background-image: url('./img/coursesBG.png');
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding: 20px 0 120px;
+}
+
+.coursesblok-inner {
+    width: 100%;
+}
+
+.main-title_coursesblok {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.coursesblok-blok {
+    grid-template-columns: repeat(auto-fill, minmax(390px, 1fr));
+    justify-items: center;
+    margin-bottom: 80px;
+}
+
+.coursesblok-card {
+    flex-direction: column;
+    min-height: 438px;
+    max-width: 390px;
+}
+
+.coursesblok-card img {
+    width: 100%;
+}
+
+.sort-course {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.sort-course_inner {
+    display: flex;
+    align-items: center;
+    gap: 0 12px;
+}
+
+.sort-course_inner button {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 0 4px;
+    color: #9A9CA5;
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 160%;
+    background: transparent;
+    border: 1px solid transparent;
+}
+
+.sort-course_inner button>span {
+    font-weight: 900;
+    font-size: 10px;
+    line-height: 150%;
+    align-self: flex-start;
+}
+
+.sort-course_inner button.active-category {
+    border: 1px solid #FF3F3A;
+    color: #FF3F3A;
+    border-radius: 4px;
+}
+
+.load-more {
+    display: flex;
+    align-items: center;
+    gap: 0 16px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #424551;
+    line-height: 160%;
+}
+
+.load-more img {
+    transition: transform 0.6s ease;
+}
+
+.load-more.rotate img {
+    transform: rotate(360deg);
+}
+
+.sort-course_form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #D7DADD;
+    padding: 12px 16px;
+    border-radius: 4px;
+    width: 25.6%;
+}
+
+.sort-course_form input,
+.sort-course_form input::placeholder {
+    border: none;
+    background: none;
+    width: 90%;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #9A9CA5;
+}
+
+.sort-course_form button {
+    width: 16px;
+    height: 16px;
+}
+
+.certificateIMG_course {
+    position: relative;
+}
+
+.certificate-inner_course {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.courses-card_inner-coursesblok {
+    padding: 24px;
+}

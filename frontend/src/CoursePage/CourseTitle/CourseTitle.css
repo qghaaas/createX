@@ -1,0 +1,38 @@
+.coursetitle {
+    width: 100%;
+    height: fit-content;
+    background-image: url('./img/coursetitleBG.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.coursetitle-inner {
+    width: 100%;
+    padding: 40px 0 120px;
+}
+
+.bot-title_course {
+    width: 55%;
+    text-align: center;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.bot-title_course h6 {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #FF3F3A;
+    margin-bottom: 12px;
+}
+
+.bot-title_course h2 {
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    color: #1E212C;
+
+}

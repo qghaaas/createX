@@ -1,0 +1,45 @@
+.header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 16px;
+    color: #424551;
+    margin-bottom: 116px;
+    padding-top: 20px;
+}
+
+.logoNav {
+    margin-right: 50px;
+}
+
+.header-nav_item {
+    display: flex;
+    gap: 40px;
+    margin-right: auto;
+}
+
+.header-nav_btn {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.link-redBTN-nav {
+    width: 207px;
+}
+
+.header-nav_btn>div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.header-nav_Courses {
+    margin-bottom: 80px;
+}
+
+.active-nav {
+    color: #FF3F3A !important;
+}

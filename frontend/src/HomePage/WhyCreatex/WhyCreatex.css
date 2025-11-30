@@ -1,0 +1,47 @@
+.whycreatex {
+    width: 100%;
+    margin: 180px 0;
+    height: fit-content;
+}
+
+.whycreatex-inner {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0 11%;
+}
+
+.whycreatex-inner>img {
+    width: 60%;
+}
+
+.whycreatex-content {
+    max-width: 400px;
+    width: 100%;
+}
+
+.main-title-whycreate {
+    margin-bottom: 40px;
+}
+
+.whycreatex-list {
+    margin-bottom: 36px;
+}
+
+.whycreatex-list_item li {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    line-height: 150%;
+    font-size: 16px;
+}
+
+.whycreatex-list_item li img {
+    margin-top: 5px;
+}
+
+.link-redBTN-whycreatex {
+    width: 161px;
+    line-height: 44px;
+}

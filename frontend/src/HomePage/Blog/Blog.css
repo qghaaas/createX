@@ -1,0 +1,105 @@
+.blog {
+    width: 100%;
+    height: fit-content;
+    padding: 120px 0 180px 0;
+}
+
+.blog-inner {
+    width: 100%;
+    color: #424551;
+}
+
+.main-title_blog {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 60px;
+}
+
+.link-redBTN_blog {
+    width: 159px;
+}
+
+.blog-card_block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.blog-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+    max-height: 507px;
+    height: fit-content;
+   
+}
+
+.blog-card_top {
+    padding: 12px;
+    background-image: url('./img/podcastBG.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 300px;
+    height: 31.48vh;
+}
+
+.blog-card_top div {
+    background: #FFFFFF;
+    border-radius: 4px;
+    justify-self: flex-start;
+    padding: 1px 8px;
+    display: flex;
+    align-items: center;
+    gap: 0 4px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.blog-card_bot ul {
+    display: flex;
+    align-items: center;
+    gap: 0 12px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 150%;
+    color: #787A80;
+}
+
+.blog-card_bot li {
+    display: flex;
+    align-items: center;
+    gap: 0 8px;
+}
+
+.blog-card_bot h3 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    color: #1E212C;
+    margin-bottom: 8px;
+}
+
+.blog-card_bot p {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 160%;
+    margin-bottom: 16px;
+}
+
+.blog-link {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 160%;
+    color: #1E212C;
+    display: flex;
+    align-items: center;
+    gap: 0 8px;
+}
